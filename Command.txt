@@ -1,0 +1,9 @@
+Each and every single time have to use "git init" to initialize git for the first time
+git init
+
+git add .
+
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/shahadat-hossain99/MY-FIRST-GITHUB.git
+git push -u origin main
